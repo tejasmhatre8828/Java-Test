@@ -1,0 +1,76 @@
+Theory JavaScript Questions :
+
+Explain the difference between var, let, and const. Provide examples of scope differences.
+
+var: Var is a function scoped and can be reassigned or redecleare.
+
+let: Let is block scoped and can be redecleare in same scope 
+
+const: const is a block scoped and can not redecleare or redecleare.
+
+...................................
+
+What is event delegation in JavaScript? Why is it useful?
+
+
+
+...................................
+
+Explain hoisting with an example for both functions and variables.
+functions:
+function declearations are fully hoisted.
+
+example:
+
+
+variables: variables are declare with var hoisted with undefind.
+
+example:
+
+
+...................................
+
+What are closures? Write a simple function demonstrating closure.
+
+closures: a function which can retains access to the variable from outer scope after the outer 
+function finished executing.
+
+.......................................
+
+How does the this keyword work in different contexts (global, object, class, arrow function)?
+
+
+....................................
+
+What is the difference between == and === in JavaScript? Why is one preferred over the other?
+
+== : Loose equality operator , It compares two values for equally. It convert values to same 
+type before comparison.
+ 
+
+
+=== : Strict equality operator, It compares two values for euality. it returns true value 
+only when both value and their type are same. 
+
+......................................
+
+Explain the call(), apply(), and bind() methods with examples.
+
+
+...........................................
+
+What are Promises and async/await? Show how to handle errors properly in both.
+
+Promises: It is an object reprents the completion of an asynchronous operation.
+It can be in three states pending, resolved and 
+
+
+async/await: a keyword async is used to declare function which returns promise. also the
+await is used inside an async function to pause execution of async function.
+............................................
+
+What is event loop in JavaScript? Explain the difference between microtasks and macrotasks with an example.
+
+How does JavaScript memory management work? Explain garbage collection briefly.
+
+
